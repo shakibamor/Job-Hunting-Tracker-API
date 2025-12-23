@@ -38,3 +38,10 @@ docker run -p 4000:4000 job-hunting-tracker
 
 ### 4. Access the API
 Open your browser or API client and navigate to http://localhost:4000/graphql, You should see the GraphQL playground or be able to send GraphQL requests.
+
+## Architecture Overview
+
+This project is a containerized Node.js API deployed on AWS using ECS Fargate
+and fronted by an Application Load Balancer.
+
+➡️ Detailed architecture: [docs/architecture.png](docs/architecture.png)
